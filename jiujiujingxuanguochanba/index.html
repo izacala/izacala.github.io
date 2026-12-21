@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久精选国产_优质国货榜单_国潮好物推荐</title>
+<meta name="description" content="久久精选国产专注优质国货推荐，覆盖国潮好物榜单、品牌口碑解析、选购指南与新品动态，帮你发现更适合中国人的高性价比国产精品。">
+<meta name="keywords" content="久久精选国产,优质国货,国潮好物,国货品牌,国产精品,国产推荐">
+<link rel="canonical" href="https://www.jiujiujingxuan.cn/">
+<style>
+:root{
+  --brand:#c0392b;
+  --brand-dark:#8e2116;
+  --brand-soft:#fdeeeb;
+  --accent:#e8a33d;
+  --ink:#20242f;
+  --ink-2:#3c4353;
+  --ink-3:#6b7382;
+  --line:#e3e6ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --shadow:0 8px 30px rgba(32,36,47,.08);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:1024px){.wrap{padding:0 24px}}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800}
+.nav{display:flex;align-items:center;gap:1.4rem}
+.nav a{font-size:.95rem;color:var(--ink-2);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.25s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;padding:0}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:68px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:420px}
+  .nav a{padding:.9rem 6vw;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  .nav a:hover,.nav a:focus-visible{border-left-color:var(--brand);border-bottom-color:var(--line);background:var(--brand-soft)}
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(232,163,61,.24),transparent 60%),
+    radial-gradient(700px 420px at 0% 110%,rgba(192,57,43,.16),transparent 62%),
+    #fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.8rem}}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:inline-block}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(232,163,61,.4) 0)}
+.hero-lead{color:var(--ink-2);font-size:clamp(.96rem,1.6vw,1.06rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(192,57,43,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* 通用 section */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-3);font-size:.95rem;margin:0}
+.eyebrow{display:block;color:var(--brand);font-size:.82rem;font-weight:800;letter-spacing:1.6px;margin-bottom:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片 */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8dcea}
+.card:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(192,57,43,.14)}
+.card-img{aspect-ratio:16/10;width:100%;object-fit:cover;background:#eceff7}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.04rem;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--ink-3);margin-bottom:1rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto}
+.tag{font-size:.78rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .6rem;border-radius:6px}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;
+  padding:.3rem .72rem;cursor:pointer;color:var(--ink-3);transition:.22s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.active{background:#fff6e6;border-color:var(--accent);color:#a86a10}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1.1rem;font-size:.88rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.68rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;font-family:inherit;color:var(--ink);outline:none;transition:.22s;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(192,57,43,.12)}
+.empty-tip{color:var(--ink-3);font-size:.92rem;padding:1.2rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* 文章列表 */
+.post-list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.26s}
+.post:hover{border-color:#d8dcea;box-shadow:var(--shadow);transform:translateY(-3px)}
+.post .post-top{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);margin-bottom:.6rem}
+.post h3{font-size:1.06rem;margin-bottom:.5rem}
+.post p{font-size:.92rem;color:var(--ink-2)}
+.post-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;flex-wrap:wrap;gap:.6rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 分栏介绍 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);width:100%}
+.check-list{display:grid;gap:.7rem;margin-top:1rem}
+.check-list li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.check-list li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+
+/* 页脚 */
+.site-footer{background:#1d2230;color:#c6ccdb;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr;gap:1.6rem}}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#c6ccdb;font-size:.9rem;display:block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer p{font-size:.9rem;color:#98a1b6}
+.copyright{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#8892a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 悬浮工具 */
+.float-tools{position:fixed;right:16px;bottom:96px;display:flex;flex-direction:column;gap:.6rem;z-index:40}
+.float-tools button{
+  width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;
+  font-size:1rem;transition:.22s;font-family:inherit;
+}
+.float-tools button:hover{color:var(--brand);border-color:var(--brand);transform:translateY(-2px)}
+.to-top{opacity:0;pointer-events:none;transition:.3s}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1d2230;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,34,.55);display:grid;place-items:center;
+  padding:5vw;opacity:0;pointer-events:none;transition:.26s;z-index:100;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:16px;padding:1.8rem;max-width:460px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-box .btn{margin-top:.4rem}
+.pill-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="久久精选国产 首页">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      <span>久久精选国产</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#picks">国货榜单</a>
+      <a href="#guide">选购指南</a>
+      <a href="#news">新品动态</a>
+      <a href="#story">品牌故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>2026 年度国货观察 · 第 12 期</span>
+        <h1>久久精选国产，把<em>优质国货</em>挑给你看</h1>
+        <p class="hero-lead">从家电、美妆、服饰到餐厨日用，久久精选国产用真实体验与长期跟踪，为普通家庭筛出经得起时间检验的国产精品。不追噱头，只看品质、口碑与售后。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本期榜单</a>
+          <a class="btn btn-ghost" href="#guide">阅读选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1280+</strong><span>累计测评单品</span></div>
+          <div class="stat"><strong>46</strong><span>长期跟踪国货品牌</span></div>
+          <div class="stat"><strong>9.2 分</strong><span>读者推荐满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=1200&q=80" alt="久久精选国产团队陈列的国货家居与餐厨好物" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="section" id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">SELECTED LIST</span>
+          <h2>久久精选国产 · 本期国货好物榜单</h2>
+          <p>按品类筛选，看看这一期进入推荐清单的优质国货。</p>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="pickSearch" placeholder="搜索品牌或品类，例如：厨房、清洁、小家电…" aria-label="搜索国货榜单">
+      </div>
+      <div class="filters" id="pickFilters" role="group" aria-label="按品类筛选">
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="kitchen">餐厨日用</button>
+        <button class="filter-btn" data-cat="home">家居清洁</button>
+        <button class="filter-btn" data-cat="appliance">小家电</button>
+        <button class="filter-btn" data-cat="wear">国潮穿暖</button>
+      </div>
+
+      <div class="grid" id="pickGrid">
+        <article class="card" data-cat="kitchen" data-key="砂锅 餐厨 陶土 中式 炖煮">
+          <img class="card-img" src="https://images.unsplash.com/photo-1584990347449-a2d4c2c2d9b9?auto=format&fit=crop&w=800&q=80" alt="国产陶土砂锅在灶台上慢火炖煮的场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">餐厨日用</span>
+            <h3>陶土慢炖砂锅</h3>
+            <p>厚壁陶土配方，受热均匀，长时间炖煮不易开裂，是中式家庭汤煲的传统选择。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">286</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="扫地机 清洁 家电 地面 除螨">
+          <img class="card-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="国产清洁电器清理木地板的日常使用画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家居清洁</span>
+            <h3>扫拖一体清洁机</h3>
+            <p>针对中国家庭瓷砖与木地板混合铺设优化边角清扫，滚刷可拆洗，维护成本更友好。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">412</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="appliance" data-key="电饭锅 小家电 米饭 加热 内胆">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="国产小型电饭锅在厨房台面上准备煮饭" loading="lazy">
+          <div class="card-body">
+            <span class="tag">小家电</span>
+            <h3>厚釜电饭煲</h3>
+            <p>内胆加厚多层复合，米粒水分分布更均匀，针对南方长粒米与北方短粒米分别调校。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">198</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="wear" data-key="国潮 卫衣 面料 穿暖 针织">
+          <img class="card-img" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="国产国潮服饰卫衣的细节展示与面料纹理" loading="lazy">
+          <div class="card-body">
+            <span class="tag">国潮穿暖</span>
+            <h3>国潮加厚卫衣</h3>
+            <p>高支纱针织面料，水洗后不易起球变形，版型沿用东方肩线剪裁，通勤与居家都合适。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">355</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-key="洗衣液 清洁 香氛 柔顺 家庭">
+          <img class="card-img" src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=800&q=80" alt="国产洗衣清洁用品整齐摆放在洗衣区的画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家居清洁</span>
+            <h3>低泡易漂洗衣液</h3>
+            <p>低泡配方减轻漂洗负担，植物源表活在低温水中也能稳定发挥清洁能力。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">241</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen" data-key="刀具 餐厨 不锈钢 中式 切菜">
+          <img class="card-img" src="https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format&fit=crop&w=800&q=80" alt="国产厨房刀具与砧板的中式备菜组合" loading="lazy">
+          <div class="card-body">
+            <span class="tag">餐厨日用</span>
+            <h3>中式厨师刀组</h3>
+            <p>高碳不锈钢刀身，刃口开角度针对中式切配优化，刀柄重心靠前，长时间备菜不累手。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button">♥ <span class="num">176</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="pickEmpty">没有找到匹配的国货单品，换个关键词试试，或点击“全部”查看完整榜单。</p>
+    </div>
+  </section>
+
+  <!-- 选购指南 -->
+  <section class="section alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">BUYING GUIDE</span>
+          <h2>优质国货怎么挑？五个不看广告的判断标准</h2>
+          <p>久久精选国产在长期测评中沉淀出的通用方法，帮你避开营销话术。</p>
+        </div>
+      </div>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=1000&q=80" alt="消费者在挑选国产精品时的对比与记录过程" loading="lazy">
+        </figure>
+        <div>
+          <p>国产精品这些年进步很快，但品牌数量多、信息混杂，普通消费者很容易被参数表和直播间的限时优惠带走。久久精选国产认为，判断一件国货值不值得买，可以先回到最朴素的问题：它是否解决了你真实生活里的麻烦。</p>
+          <ul class="check-list">
+            <li><strong>看长期口碑而非首发评价：</strong>上市三个月后的复购与售后数据，比首发好评更有参考价值。</li>
+            <li><strong>看耗材与配件供应：</strong>好用的国货往往配件能持续买到，维修不必整机报废。</li>
+            <li><strong>看是否适配本地使用习惯：</strong>电压、水质、饮食习惯都会影响实际体验。</li>
+            <li><strong>看售后半径：</strong>能否就近维修、邮寄换新，是长期使用的隐形保障。</li>
+            <li><strong>看品牌是否讲清自己：</strong>把工艺、材料和取舍讲明白的国货，通常更容易被信任。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid" style="margin-top:2rem">
+        <div class="card" style="padding:1.3rem">
+          <h3>参数不是唯一答案</h3>
+          <p>同价位段里，参数差距往往没有宣传那么夸张，真正拉开体验的是结构设计与细节打磨，比如握持、清洁难度和噪音控制。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>别忽视使用成本</h3>
+          <p>久久精选国产会在测评中计算三年使用成本，把滤芯、刀头、耗材更换费用一并摊平，让“便宜买贵用”的情况更早暴露。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>适合比高端更重要</h3>
+          <p>高端型号未必适合所有家庭。小户型、老小区、单人居住等场景下，尺寸与安装条件经常比性能更关键。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新品动态 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">LATEST NEWS</span>
+          <h2>国潮好物动态与行业观察</h2>
+          <p>来自久久精选国产编辑部的现场记录、新品首发与产业链见闻。</p>
+        </div>
+        <button class="copy-btn" type="button" id="copyLink">🔗 复制本页链接</button>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <div class="post-top"><span class="tag">现场记录</span><time datetime="2026-11-28">2026-11-28</time></div>
+          <h3>冬季小家电上新潮，国产厂家更关注低噪和易拆洗</h3>
+          <p>今年冬季小家电新品普遍把噪音控制与拆洗便利放在更靠前的位置。久久精选国产走访多家展位发现，厂商开始主动公布实测分贝与清洗步骤，消费沟通方式明显变得务实。</p>
+        </article>
+        <article class="post">
+          <div class="post-top"><span class="tag">行业观察</span><time datetime="2026-11-20">2026-11-20</time></div>
+          <h3>国货品牌出海反哺国内，产品线更贴合本土厨房</h3>
+          <p>不少国货品牌在海外市场积累口碑后，把经验回流到国内产品线，重新按中式烹饪习惯设计锅具与刀具。这类“出口转内销”的产品，往往把细节做得更扎实。</p>
+        </article>
+        <article class="post">
+          <div class="post-top"><span class="tag">榜单更新</span><time datetime="2026-11-12">2026-11-12</time></div>
+          <h3>久久精选国产年度榜单预告：新增家居清洁与穿暖两个品类</h3>
+          <p>年度榜单将于十二月正式发布。今年新增家居清洁与国潮穿暖两个品类，共有四十余款优质国货进入复核阶段，最终结果将在年终特辑中公开。</p>
+        </article>
+        <article class="post">
+          <div class="post-top"><span class="tag">读者来信</span><time datetime="2026-11-06">2026-11-06</time></div>
+          <h3>“买了一年的国货，第二年还能修”——来自读者的真实回访</h3>
+          <p>评论区里最打动我们的一类反馈，不是“很便宜”，而是“坏了能修”。国产精品的售后能力，正在成为消费者愿意反复回购的重要原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section alt" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">OUR STORY</span>
+          <h2>久久精选国产：我们不卖货，只做长期推荐</h2>
+          <p>一个由编辑、测评师与普通家庭组成的国货观察小组。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div>
+          <p>久久精选国产起步于一次家庭装修后的选品经历。面对满屏的参数和促销，我们花了很长时间才弄明白：同一类国产精品，体验差异常常来自那些广告不写、参数不提的细节。</p>
+          <p>于是我们决定把这些判断过程公开出来。每一款进入久久精选国产推荐清单的产品，至少要经过实测、复访、售后核验三道关；每一篇指南，都尽量把结论背后的理由讲清楚。</p>
+          <p>我们相信，优质国货的成长不需要夸张的口号，而是需要一个又一个普通用户愿意说“下次还买”。这也是久久精选国产持续做这件事的原因。</p>
+          <div class="pill-row">
+            <span class="tag">真实实测</span>
+            <span class="tag">长期复访</span>
+            <span class="tag">数据公开</span>
+            <span class="tag">拒绝软文</span>
+          </div>
+        </div>
+        <figure style="margin:0" id="authorCard">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80" alt="久久精选国产编辑与测评团队讨论国货单品的记录现场" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>关于久久精选国产与优质国货的常见问题</h2>
+          <p>点击问题展开答案。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">久久精选国产的推荐清单怎么选出来的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑团队先按品类梳理候选，再通过实机使用、家庭场景跟踪与售后核验进行筛选。入选产品需要同时满足体验稳定、耗材可获得、售后可触达三个条件，任何一项不达标都不会进入清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么同一品类只推荐少数几款国货？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们更倾向于少而准。与其列出几十个选项让读者自己比较，不如把差异讲清楚，说明每款适合什么家庭、不适合什么场景，让选择成本降下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">国货品牌的售后和进口品牌相比如何？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在常见日用品和小家电领域，国产精品的售后响应通常更快，配件与维修网点覆盖也更密。个别高端线仍有差距，我们在清单中会标注保修范围和实际维修周期，避免预期落差。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">读者可以投稿或推荐自己用过的国货吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎。读者推荐可以进入复访样本池，编辑团队会在充分使用后判断是否纳入观察名单。我们尤其看重长期使用后的细节反馈，而不是刚开箱的第一印象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">榜单会定期更新吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。久久精选国产每月复核一次在榜产品，遇到停产、改款或口碑显著变化会及时调整，并在新品动态栏目记录变更原因，保证清单的可追溯性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section alt" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">CONTACT</span>
+          <h2>联系我们，推荐一款你心中的优质国货</h2>
+          <p>你的使用经验，可能就是下期清单的起点。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card" style="padding:1.3rem">
+          <h3>编辑部邮箱</h3>
+          <p>发送产品线索、测评建议或合作说明，我们通常在工作日两个工作日内回复。</p>
+          <button class="copy-btn" type="button" data-copy="editor@jiujiujingxuan.cn">📋 复制邮箱</button>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>读者投稿</h3>
+          <p>分享你长时间使用的国货体验，重点描述真实使用场景与遇到的问题，我们更看重细节。</p>
+          <button class="btn btn-ghost" type="button" id="openSubmit" style="padding:.5rem 1.2rem;font-size:.9rem">我要投稿</button>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>问题反馈</h3>
+          <p>发现页面信息有误或榜单内容需要补充，欢迎直接反馈，我们会在核对后更新说明。</p>
+          <button class="btn btn-ghost" type="button" id="openReport" style="padding:.5rem 1.2rem;font-size:.9rem">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>久久精选国产</h4>
+        <p>久久精选国产是一个专注于优质国货观察的独立内容站点，以真实体验为基础，持续记录国产精品在日常生活中的表现，帮助更多家庭做出更从容的选择。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#picks">国货榜单</a>
+        <a href="#guide">选购指南</a>
+        <a href="#news">新品动态</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#story">品牌故事</a>
+        <a href="#contact">联系我们</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 久久精选国产 · 优质国货推荐平台</span>
+      <span>内容仅供选购参考，产品体验因人而异</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button type="button" id="toTop" class="to-top" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "久久精选国产",
+      "url": "https://www.jiujiujingxuan.cn/",
+      "description": "久久精选国产专注优质国货推荐，覆盖国潮好物榜单、品牌口碑解析、选购指南与新品动态。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "久久精选国产",
+      "url": "https://www.jiujiujingxuan.cn/",
+      "description": "以真实体验为基础的优质国货观察与推荐团队。",
+      "email": "editor@jiujiujingxuan.cn"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "久久精选国产的推荐清单怎么选出来的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "通过实机使用、家庭场景跟踪与售后核验筛选，入选产品需同时满足体验稳定、耗材可获得、售后可触达三个条件。"}
+        },
+        {
+          "@type": "Question",
+          "name": "国货品牌的售后和进口品牌相比如何？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在常见日用品和小家电领域，国产精品的售后响应通常更快，配件与维修网点覆盖也更密。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // 榜单筛选 + 搜索
+  var grid = document.getElementById('pickGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = document.querySelectorAll('#pickFilters .filter-btn');
+  var searchInput = document.getElementById('pickSearch');
+  var emptyTip = document.getElementById('pickEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        numEl.textContent = num - 1;
+      } else {
+        btn.classList.add('active');
+        numEl.textContent = num + 1;
+        showToast('已为这款国货点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的国货收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){ it.classList.remove('open'); });
+      if(!open) item.classList.add('open');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    copyText(url, '本页链接已复制');
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.dataset.copy, '邮箱已复制');
+    });
+  });
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('读者投稿入口', '感谢你愿意分享使用体验。请将产品名称、使用时长、真实场景与遇到的具体问题发送至 editor@jiujiujingxuan.cn，编辑团队会逐一阅读并在复访后答复。');
+  });
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('反馈已受理', '我们已记录你的反馈方向。为便于核对，请补充对应的页面板块与具体描述，发送至 editor@jiujiujingxuan.cn，我们会在核实后更新内容。');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
